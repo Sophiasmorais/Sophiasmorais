@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Sophia Morais</title>
+  <desc id="desc">Uma varinha mágica com pequenos brilhos ao redor do nome Sophia Morais em letra cursiva delicada.</desc>
+  <defs>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c7ed"/>
+      <stop offset="0.55" stop-color="#d99bd2"/>
+      <stop offset="1" stop-color="#b982c7"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g fill="none" stroke="url(#pink)" stroke-width="2" opacity=".85">
+    <path d="M80 175 Q175 40 275 112 T465 105"/>
+    <path d="M760 105 Q900 20 1030 115 T1140 78"/>
+  </g>
+  <g transform="translate(85 166) rotate(-38)">
+    <rect x="-5" y="-7" width="155" height="12" rx="6" fill="#d8a6d0" stroke="#f5d7f0" stroke-width="2"/>
+    <path d="M145 -7 L172 -1 L145 5Z" fill="#f5d7f0"/>
+    <path d="M-12 -1 L-25 -9 L-25 7Z" fill="#b982c7"/>
+    <circle cx="154" cy="-1" r="4" fill="#fff" filter="url(#glow)"/>
+  </g>
+  <g fill="#f5d7f0" filter="url(#glow)">
+    <path d="M260 38 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z"/>
+    <path d="M1010 40 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z"/>
+    <path d="M1100 174 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z"/>
+    <circle cx="385" cy="45" r="3"/><circle cx="830" cy="206" r="3"/><circle cx="950" cy="26" r="2.5"/><circle cx="180" cy="210" r="2.5"/>
+  </g>
+  <text x="610" y="157" text-anchor="middle" fill="url(#pink)" font-family="'Apple Chancery','URW Chancery L','Brush Script MT',cursive" font-size="108" font-style="italic" filter="url(#glow)">Sophia Morais</text>
+</svg>
